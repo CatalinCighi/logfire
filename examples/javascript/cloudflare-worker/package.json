@@ -8,10 +8,10 @@
 		"start": "wrangler dev"
 	},
 	"devDependencies": {
-		"@cloudflare/vitest-pool-workers": "^0.4.5",
+		"@cloudflare/vitest-pool-workers": "^0.11.1",
 		"@cloudflare/workers-types": "^4.20240821.1",
 		"typescript": "^5.5.2",
-		"wrangler": "^3.60.3"
+		"wrangler": "^4.54.0"
 	},
 	"dependencies": {
 		"@microlabs/otel-cf-workers": "^1.0.0-rc.45",
